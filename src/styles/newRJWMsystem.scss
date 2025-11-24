@@ -1,0 +1,292 @@
+// 登录页面-定制样式
+.login-ruiji {
+  .el-form-item {
+    border: none;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .add-distance {
+    margin-top: 68px;
+  }
+}
+
+// .dashboard-container {
+//   height: 100%;
+
+//   .container {
+//     height: 100%;
+//   }
+// }
+.el-radio {
+  .el-radio__label {
+    color: #333;
+  }
+}
+
+//统一修改单选按钮样式
+.el-radio__inner::after {
+  background-color: #333;
+}
+
+//统一修改表单label的样式
+.el-form-item__label {
+  color: #333;
+}
+
+.el-input__inner {
+  border-color: #E5E4E4;
+}
+
+//统一修改输入框提示文字的样式
+.el-input__inner::-webkit-input-placeholder,
+.el-input__inner::-moz-placeholder,
+.el-input__inner::-ms-input-placeholder {
+  color: #BDBDBD;
+}
+
+// 修复 Element Plus 输入框样式冲突
+.el-input {
+  --el-input-width: 100%;
+  width: 100%;
+  font-size: 14px;
+  display: inline-flex !important;
+  position: relative;
+  vertical-align: middle;
+  
+  .el-input__wrapper {
+    width: 100% !important;
+    box-sizing: border-box;
+    display: inline-flex !important;
+    -ms-flex-positive: 1;
+    -ms-flex-preferred-size: 0;
+    flex-grow: 1;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    padding: 1px 11px;
+    background-color: #fff !important;
+    background-image: none !important;
+    border-radius: 4px;
+    box-shadow: 0 0 0 1px #E5E4E4 inset !important;
+    transition: box-shadow 0.2s cubic-bezier(0.645, 0.045, 0.355, 1);
+    cursor: text;
+    
+    &:hover {
+      box-shadow: 0 0 0 1px #bac0cd inset !important;
+    }
+    
+    &.is-focus {
+      box-shadow: 0 0 0 1px #ffc200 inset !important;
+    }
+  }
+  
+  .el-input__inner {
+    width: 100% !important;
+    -ms-flex-positive: 1;
+    -ms-flex-preferred-size: 0;
+    flex-grow: 1;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    color: #333 !important;
+    font-size: 14px !important;
+    height: 32px !important;
+    line-height: 32px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    outline: none !important;
+    border: none !important;
+    background: transparent !important;
+    box-sizing: border-box !important;
+    text-align: start;
+    display: inline-block !important;
+    
+    &::placeholder {
+      color: #BDBDBD !important;
+    }
+    
+    &::-webkit-input-placeholder {
+      color: #BDBDBD !important;
+    }
+    
+    &::-moz-placeholder {
+      color: #BDBDBD !important;
+    }
+    
+    &::-ms-input-placeholder {
+      color: #BDBDBD !important;
+    }
+  }
+  
+  // 确保 suffix 和 prefix 不遮挡输入内容
+  .el-input__prefix,
+  .el-input__suffix {
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    pointer-events: none;
+  }
+  
+  .el-input__prefix-inner,
+  .el-input__suffix-inner {
+    pointer-events: all;
+  }
+}
+
+// 特别修复表单页面的输入框问题
+.el-form {
+  .el-form-item {
+    .el-input {
+      .el-input__wrapper {
+        background: #fff !important;
+      }
+      
+      .el-input__inner {
+        // 强制显示输入内容 - 使用最高优先级
+        color: rgb(51, 51, 51) !important;
+        font-size: 14px !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        text-overflow: clip !important;
+        white-space: nowrap !important;
+        overflow: visible !important;
+        text-indent: 0 !important;
+        letter-spacing: normal !important;
+        word-spacing: normal !important;
+        text-transform: none !important;
+        
+        // 确保输入时和失焦后都显示
+        &:focus,
+        &:active,
+        &:not(:placeholder-shown) {
+          color: rgb(51, 51, 51) !important;
+          opacity: 1 !important;
+        }
+      }
+      
+      // 确保 count 不遮挡输入
+      .el-input__count {
+        background: transparent;
+      }
+    }
+  }
+}
+
+// 添加员工页面特殊修复
+.addBrand-container {
+  .el-input__inner {
+    color: #333333 !important;
+    -webkit-text-fill-color: #333333 !important;
+  }
+}
+
+//el-image相关样式设置
+.dashboard-container {
+  margin: 0 !important;
+  padding: 20px !important;
+
+  .el-table .cell {
+    .el-image>img {
+      width: 40px;
+      border-radius: 5px;
+    }
+  }
+}
+
+//分页样式设置
+.el-pagination {
+  .el-pagination__total {
+    font-size: 14px;
+    font-family: PingFangSC, PingFangSC-Regular;
+    font-weight: 400;
+    color: #333333;
+  }
+
+  .el-pagination__sizes {
+    .el-input__inner {
+      font-size: 14px;
+      font-family: Helvetica;
+      text-align: left;
+      color: #333333;
+    }
+  }
+
+  .el-pager {
+    font-size: 14px;
+    font-family: MicrosoftYaHei;
+    font-weight: 400 !important;
+  }
+
+  .el-pagination__jump {
+    font-size: 14px;
+    font-family: PingFangSC, PingFangSC-Regular;
+    font-weight: 400;
+    color: #333333;
+
+    .el-pagination__editor.el-input {
+      font-family: Helvetica;
+    }
+  }
+}
+
+//弹框关闭按钮颜色
+.el-icon-circle-close {
+  color: white;
+}
+
+//表格编辑列内容样式修正
+.dashboard-container .container .el-table tbody tr td .cell button span {
+  padding: 0 10px;
+}
+
+.dashboard-container .container .el-table tbody tr td .cell button:first-child span {
+  padding-left: 10px;
+}
+
+//按钮的背景色设置
+.el-button--primary {
+  color: #333333;
+  background: #FFC200;
+  border-color: #FFC200;
+}
+
+.el-button--primary:hover {
+  background: #fdd24c;
+  border-color: #fdd24c;
+  color: #333333;
+}
+
+.el-button--primary:active {
+  background: #efb602;
+  border-color: #efb602;
+  color: #333333;
+}
+
+.el-button--text {
+  font-weight: 400 !important;
+  font-size: 13px !important;
+}
+
+.el-table td {
+  font-size: 13px !important;
+}
+
+.el-table .cell,
+.el-table th div,
+.el-table--border td:first-child .cell,
+.el-table--border th:first-child .cell {
+  padding-left: 30px !important;
+  padding-right: 0 !important;
+}
+
+.el-table-column--selection .cell {
+  padding-left: 12px !important;
+  padding-right: 0 !important;
+  text-overflow: clip !important;
+}
+
+.el-table-column--selection .cell .el-checkbox__inner {
+  width: 13px;
+}
+

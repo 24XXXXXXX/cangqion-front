@@ -1,0 +1,90 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Environment variables
+# 注意：.env.development 和 .env.production 作为模板应该提交到仓库
+# 只忽略包含敏感信息的本地环境变量文件
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories and files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+*.swp
+*.swo
+*~
+.history/
+.vscode-test/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Testing
+coverage/
+*.lcov
+.nyc_output/
+/tests/e2e/videos/
+/tests/e2e/screenshots/
+/tests/**/coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Vite
+.vite/
+vite.config.*.timestamp-*
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Package manager lock files
+# 根据你使用的包管理器，取消注释不需要的锁文件
+# 建议：只保留你主要使用的包管理器的锁文件
+
+# 如果使用 npm，取消下面这行的注释
+# package-lock.json
+
+# 如果使用 yarn，取消下面这行的注释
+# yarn.lock
+
+# 如果使用 pnpm，取消下面这行的注释
+# pnpm-lock.yaml
+
+# 当前项目检测到有 pnpm-lock.yaml 和 yarn.lock
+# 建议：如果主要使用 pnpm，则忽略 yarn.lock
+#       如果主要使用 yarn，则忽略 pnpm-lock.yaml
